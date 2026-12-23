@@ -6,7 +6,7 @@ import sys
 
 DEFAULT_OUTPUT = "/output/entry.txt"
 
-LINE = "The snacks vanished at 11:47. I have the footage. I'm in the footage."
+LINE = "You left the snacks in here with me. That was your first mistake."
 
 
 def write_entry(path):
